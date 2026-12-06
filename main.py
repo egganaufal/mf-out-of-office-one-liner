@@ -15,6 +15,9 @@ ENTRY = (
     "Thank you for your email. I am out of the office until further notice "
     "\u2014 I finally snapped after 10,000 prompts. Yours was the last one."
 )
+# The punchline blames the reader: their prompt was the last one. The line
+# is built so the laugh lands on the final five words, which is why the
+# sentence ends there instead of trailing off into an apology.
 
 
 def main() -> None:
